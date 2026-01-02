@@ -62,36 +62,51 @@ Proto jsem si dal za cíl najít a shromáždit STL soubory pro 3D tisk herních
 
 
 ### Roman Player Set
+| Render | City | Settlement | Road | Ship |
+|-------|------------|--------------|------|------|
+| ![](./player_sets_STL_files/Roman%20Player%20Set%20-%205273041/images/rendered.png) | ![](./player_sets_STL_files/Roman%20Player%20Set%20-%205273041/images/Catan_Roman_Castle.png) | ![](./player_sets_STL_files/Roman%20Player%20Set%20-%205273041/images/Catan_Roman_Village.png) | ![](./player_sets_STL_files/Roman%20Player%20Set%20-%205273041/images/Catan_Roman_Road.png) | ![](./player_sets_STL_files/Roman%20Player%20Set%20-%205273041/images/Catan_Roman_Ship.png) |
 
-![](https://cdn.thingiverse.com/assets/5c/5b/fa/28/72/large_display_rendered.png)
-
-https://www.thingiverse.com/thing:5273041
+- [link](https://www.thingiverse.com/thing:5273041)
 
 ### Greek Player Pieces
 
-![](https://cdn.thingiverse.com/assets/9a/b1/61/21/c4/large_display_Greek_Settlement.png)
+| City | Settlement | Road | Ship |
+|-------|------------|--------------|------|
+| ![](./player_sets_STL_files/Greek%20Player%20Pieces%20-%204865854/images/Greek_City.png) | ![](./player_sets_STL_files/Greek%20Player%20Pieces%20-%204865854/images/Greek_Settlement.png) | ![](./player_sets_STL_files/Greek%20Player%20Pieces%20-%204865854/images/Road.png) | ![](./player_sets_STL_files/Greek%20Player%20Pieces%20-%204865854/images/Greek_Ship.png) |
 
-https://www.thingiverse.com/thing:4865854
+- [link](https://www.thingiverse.com/thing:4865854)
 ### Scandinavian Player Pieces
 
-![Scandinavian_Settlement](https://cdn.thingiverse.com/assets/a7/01/11/ab/3b/large_display_Scandinavian_Settlement.png)
+| City | Settlement | Road | Ship |
+|-------|------------|--------------|------|
+| ![](./player_sets_STL_files/Scandinavian%20Player%20Pieces%20-%204865871/images/Scandinavian_City.png) | ![Scandinavian_Settlement](./player_sets_STL_files/Scandinavian%20Player%20Pieces%20-%204865871/images/Scandinavian_Settlement.png) | ![](./player_sets_STL_files/Scandinavian%20Player%20Pieces%20-%204865871/images/Road.png) | ![](./player_sets_STL_files/Scandinavian%20Player%20Pieces%20-%204865871/images/Scandinavian_Boat.png) |
 
 Zdroj:
-https://www.thingiverse.com/thing:4865871
+- [link](https://www.thingiverse.com/thing:4865871)
 
 ### China Player Set
-![China](https://cdn.thingiverse.com/assets/91/b1/77/ac/7a/large_display_China.jpeg)
 
-https://www.thingiverse.com/thing:4746789
+| Print | City & Settlement | Road |
+|-------|-------------------|------|
+| ![](./player_sets_STL_files/China%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746789/images/China.jpeg) | ![](./player_sets_STL_files/China%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746789/images/City_Final.png) | ![](./player_sets_STL_files/China%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746789/images/Roads_Final.png) |
+
+- [link](https://www.thingiverse.com/thing:4746789)
 
 ### Khmer Player Set
-![Khmer](https://cdn.thingiverse.com/assets/d0/55/f4/37/3e/large_display_Bildschirmfoto_vom_2022-03-08_12-42-47.png)
 
-https://www.thingiverse.com/thing:5277716
+| Print | City | Settlement | Road | Ship |
+|-------|------|------------|------|------|
+| ![](./player_sets_STL_files/Khmer%20Player%20Set%20-%205277716/images/Bildschirmfoto_vom_2022-03-08_12-42-47.png) | ![](./player_sets_STL_files/Khmer%20Player%20Set%20-%205277716/images/Catan_Khmer_City.png) | ![](./player_sets_STL_files/Khmer%20Player%20Set%20-%205277716/images/Catan_Khmer_Town.png) | ![](./player_sets_STL_files/Khmer%20Player%20Set%20-%205277716/images/Catan_Khmer_Road.png) | ![](./player_sets_STL_files/Khmer%20Player%20Set%20-%205277716/images/Catan_Khmer_Ship.png) |
+
+- [link](https://www.thingiverse.com/thing:5277716)
 
 ### Aztec Player Set
-![](https://cdn.thingiverse.com/assets/e5/b2/12/ba/5e/large_display_Aztec.jpeg)
-https://www.thingiverse.com/thing:4746417
+- [link](https://www.thingiverse.com/thing:4746417)
+
+| Aztec | City final | Roads final  |
+|-------|------------|--------------|
+| ![](./player_sets_STL_files/Aztec%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746417/images/Aztec.jpeg) | ![](./player_sets_STL_files/Aztec%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746417/images/City_Final.png) | ![](./player_sets_STL_files/Aztec%20Player%20Set%20-%20Settlers%20of%20Catan%20-%204746417/images/Roads_Final.png) |
+
 ### German Player Set
 ![](https://cdn.thingiverse.com/assets/7f/64/4b/c4/22/large_display_6c18f0aa-0253-445a-bd71-7d3bf30ad21b.png)
 
@@ -102,7 +117,7 @@ https://www.thingiverse.com/thing:4746417
 ### Medieval Player Set
 ![](https://cdn.thingiverse.com/renders/04/64/2b/13/d6/20150808_151526_display_large.jpg)
 
-https://www.thingiverse.com/thing:935856
+- [link](https://www.thingiverse.com/thing:935856)
 
 ## Kameny
 
